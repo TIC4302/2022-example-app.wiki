@@ -10,13 +10,13 @@ Please choose a version compatible to your Operating System*
 > ⚠️ _Incase of any issue during the setup, please contact the course instructors_
 
 ## Contents
-* [Environment Setup](https://github.com/TIC4302/2022/wiki/Environment-Setup)
-* [Application Walkthrough](https://github.com/TIC4302/2022/wiki/Application-Walkthrough)
-* [Applicaiton Build](https://github.com/TIC4302/2022/wiki/Applicaiton-Build)
-* [Application Testing](https://github.com/TIC4302/2022/wiki/Application-Testing)
-* [Application Deployment](https://github.com/TIC4302/2022/wiki/Application-Deployment)
-* [Automation of CI/CD](https://github.com/TIC4302/2022/wiki/Automation-of-CI-CD)  
-* [References](https://github.com/TIC4302/2022/wiki/References)
+* [Environment Setup](https://github.com/TIC4302/2022-example-app/wiki/Environment-Setup)
+* [Application Walkthrough](https://github.com/TIC4302/2022-example-app/wiki/Application-Walkthrough)
+* [Application Build](https://github.com/TIC4302/2022-example-app/wiki/Applicaiton-Build)
+* [Application Testing](https://github.com/TIC4302/2022-example-app/wiki/Application-Testing)
+* [Application Deployment](https://github.com/TIC4302/2022-example-app/wiki/Application-Deployment)
+* [Automation of CI/CD](https://github.com/TIC4302/2022-example-app/wiki/Automation-of-CI-CD)  
+* [References](https://github.com/TIC4302/2022-example-app/wiki/References)
 
 ## DevOps Model
 ![devops-model](img/devops-model.png)
