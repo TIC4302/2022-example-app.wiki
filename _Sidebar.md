@@ -1,7 +1,7 @@
 * [Home]()
 * [Environment Setup](https://github.com/TIC4302/2022-example-app/wiki/Environment-Setup)
 * [Application Walkthrough](https://github.com/TIC4302/2022-example-app/wiki/Application-Walkthrough)
-* [Applicaiton Build](https://github.com/TIC4302/2022-example-app/wiki/Applicaiton-Build)
+* [Application Build](https://github.com/TIC4302/2022-example-app/wiki/Applicaiton-Build)
 * [Application Testing](https://github.com/TIC4302/2022-example-app/wiki/Application-Testing)
 * [Application Deployment](https://github.com/TIC4302/2022-example-app/wiki/Application-Deployment)
 * [Automation of CI/CD](https://github.com/TIC4302/2022-example-app/wiki/Automation-of-CI-CD)  
