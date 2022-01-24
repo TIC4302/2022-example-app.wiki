@@ -6,7 +6,7 @@ Please choose a version compatible to your Operating System*
 | :---        | :----:|  :----: |  :----: |
 |<a href="https://www.virtualbox.org/wiki/Downloads"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="30">  VirtualBox</a>  | ✔     | ✔      | ✔     |
 |<a href="https://www.vagrantup.com/downloads"><img alt="Vagrant" src="https://seeklogo.com/images/V/vagrant-logo-B214F47636-seeklogo.com.png" width="30"> Vagrant</a>     | ✔     | ✔      | ✔     |
-
+|<a href="https://code.visualstudio.com/download"><img alt="VSCode" src="https://user-images.githubusercontent.com/674621/71187801-14e60a80-2280-11ea-94c9-e56576f76baf.png" width="30"> VSCode</a>     | ✔     | ✔      | ✔     |
 > ⚠️ _Incase of any issue during the setup, please contact the course instructors_
 
 ## Contents
