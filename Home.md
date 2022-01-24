@@ -1,1 +1,36 @@
-Welcome to the 2022 wiki!
+## ⚙️ Pre-requisites Software
+> ❗️*Softwares to be installed for setting up the environment. 
+Please choose a version compatible to your Operating System*
+
+| Softwares  | <img src="https://cdn.iconscout.com/icon/free/png-256/ios-apple-572947.png" alt="MacOS" width="90"/> | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Windows_logo_-_2012_derivative.svg/1200px-Windows_logo_-_2012_derivative.svg.png" alt="Windows" width="90"/> |  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1200px-Tux.svg.png" alt="Linux"  width="90"/>  |
+| :---        | :----:|  :----: |  :----: |
+|<a href="https://www.virtualbox.org/wiki/Downloads"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="30">  VirtualBox</a>  | ✔     | ✔      | ✔     |
+|<a href="https://www.vagrantup.com/downloads"><img alt="Vagrant" src="https://seeklogo.com/images/V/vagrant-logo-B214F47636-seeklogo.com.png" width="30"> Vagrant</a>     | ✔     | ✔      | ✔     |
+
+> ⚠️ _Incase of any issue during the setup, please contact the course instructors_
+
+## Contents
+* [Environment Setup](https://github.com/sristisravan/tic4302-app/wiki/Environment-Setup)
+* [Application Walkthrough](https://github.com/sristisravan/tic4302-app/wiki/Application-Walkthrough)
+* [Applicaiton Build](https://github.com/sristisravan/tic4302-app/wiki/Applicaiton-Build)
+* [Application Testing](https://github.com/sristisravan/tic4302-app/wiki/Application-Testing)
+* [Application Deployment](https://github.com/sristisravan/tic4302-app/wiki/Application-Deployment)
+* [Automation of CI/CD](https://github.com/sristisravan/tic4302-app/wiki/Automation-of-CI-CD)  
+* [References](https://github.com/sristisravan/tic4302-app/wiki/References)
+
+## DevOps Model
+![devops-model](img/devops-model.png)
+
+### Tools List
+| Stage  | Tools/Software  |
+| :---:  | :---: |
+| Plan   | Github Wiki|
+| Code   | Python3, Visual Studio Code |
+| Build  | Python Flask,  Docker |
+| Test   | Python Requests |
+| Release| Github, Docker |
+| Deploy  | Heroku |
+| Operate | Github |
+| Monitor | Github Issues |
+
+
