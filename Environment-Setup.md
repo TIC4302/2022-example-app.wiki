@@ -5,7 +5,7 @@
   ![github-fork](img/github-fork.png)
 * In the terminal, Clone the repository from Github using the command
   ```
-  git clone https://github.com/sristisravan/tic4302-app.git
+  git clone https://github.com/TIC4302/2022.git
   ```
   *Replace the github URL with URL from your repository*
 * Navigate to the directory Environment using the command 
