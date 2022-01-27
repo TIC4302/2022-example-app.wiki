@@ -1,4 +1,4 @@
-The applicaiton will be deployed to docker hub repository. 
+The application will be deployed to Docker hub repository. 
 
 ### Information required
 * An account in [Dockerhub](https://hub.docker.com/)
