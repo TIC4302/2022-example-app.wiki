@@ -1,6 +1,5 @@
 ## Building application locally in VM
-* Launch the terminal in the VSCode and enter the command 
-![launch-terminal](img/launch-terminal.png)
+* Launch the terminal in the VSCode and enter the command.
   ```
   python3 chaimtube.py
   ```
@@ -105,5 +104,5 @@
 
 * Use the command below to build the application using docker 
   ```
-  docker-compose -f docker-compose.yml --build -d
+  docker-compose -f docker-compose.yml --build
   ```
