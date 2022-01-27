@@ -5,12 +5,12 @@
   ![github-fork](img/github-fork.png)
 * In the terminal, Clone the repository from Github using the command
   ```
-  git clone https://github.com/TIC4302/2022.git
+  git clone https://github.com/TIC4302/2022-example-app
   ```
   *Replace the github URL with URL from your repository*
 * Navigate to the directory Environment using the command 
   ```
-  cd tic4302-app/environment
+  cd 2022-example-app/environment
   ```
 * Bring up the environment
   ```
@@ -41,7 +41,11 @@
   mysql --version
   sudo service mysql status
   ```
-* Finally to check if the app is working, navigate to the repository folder and use the follwing command
+* To install requirement of the application, navigate to the web app repository folder, and execute this following command
+  ```
+  pip3 install -r requirements.txt
+  ```
+* Finally to check if the app is working, navigate to the repository folder and use the following command
   ```
   python3 chaimtube.py
   ```
