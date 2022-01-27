@@ -39,11 +39,18 @@
   ```
   python3 chaimtube.py
   ```
-  ![app-home](img/app-home.png)
 
 ## Building the Docker Image
 * Let us restructure the `app` folder contents as shown below 
-  ![folder-structure](img/folder-structure.png)
+  ```
+  app
+   |- web
+       |- static
+          |- images
+          |- style.css
+       |- templates
+   |- db 
+  ```
 * Create a new file with name `Dockerfile` in `web` subfolder
 * Enter the following contents below in the Dockerfile 
   ```
