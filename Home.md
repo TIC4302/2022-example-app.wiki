@@ -34,3 +34,7 @@ Please choose a version compatible to your Operating System*
 | Monitor | Github Issues |
 
 
+## Video Tutorial
+<a href="https://drive.google.com/file/d/1Fo01yPiIh7Kuuvr0JoBdi1g-SRxtIZqk/view?usp=sharing" title="Video Tutorial"><img src="https://github.com/TIC4302/2022-example-app/wiki/img/devops-model.png" alt="Video Tutorial" /></a>
+
+

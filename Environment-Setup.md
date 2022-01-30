@@ -54,6 +54,7 @@
 
 
 ### Checklist
+
 * To check if git is installed 
   ```
   git --version
@@ -71,13 +72,17 @@
   mysql --version
   sudo service mysql status
   ```
-* To install requirement of the application, navigate to the web app repository folder, and execute this following command
+* To obtain the application source code to VM use the following command
+  ```
+  git clone https://github.com/TIC4302/2022-example-app
+  ```
+  ![git-clone-in-vm](img/file-from-git.png)
+* To install requirements of the application, navigate to the web app repository folder, and execute this following command
   ```
   pip3 install -r requirements.txt
   ```
 * Finally to check if the app is working, navigate to the repository folder and use the following commands
   ```
-  pip install -r requirements.txt
   python3 chaimtube.py
   ```
 
