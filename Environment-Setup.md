@@ -76,7 +76,7 @@
   ```
   git clone https://github.com/TIC4302/2022-example-app
   ```
-  ![git-clone-in-vm](img/file-from-git.png)
+  ![git-clone-in-vm](img/file-from-github.png)
 * To install requirements of the application, navigate to the web app repository folder, and execute this following command
   ```
   pip3 install -r requirements.txt
