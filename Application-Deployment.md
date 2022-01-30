@@ -30,10 +30,10 @@ The application will be deployed to Docker hub repository.
   ![Github-Settings](img/github-settings.png)
 
 * In the "Settings" page on the left side select the "Secrets" option and select the "Actions" tab
-  ![Github-Secrets](github-secrets.png)
+  ![Github-Secrets](img/github-secrets.png)
 
 * Select "New repository secret" to add secrets to your repository.
-  ![repo-secret](repo-secret.png)
+  ![repo-secret](img/repo-secret.png)
 
 * Create a first secret with name "DOCKERHUB_USERNAME" and the value is your dockerhub username. 
 > Example below is shown for my dockerhub username "sristisravan" replace it with your username
