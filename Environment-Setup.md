@@ -5,12 +5,12 @@
   ![github-fork](img/github-fork.png)
 * In the terminal, Clone the repository from Github using the command
   ```
-  git clone https://github.com/TIC4302/2022.git
+  git clone https://github.com/TIC4302/2022-example-app
   ```
   *Replace the github URL with URL from your repository*
 * Navigate to the directory Environment using the command 
   ```
-  cd tic4302-app/environment
+  cd 2022-example-app/environment
   ```
 * Bring up the environment
   ```
@@ -18,9 +18,13 @@
   ```
 * Extract the ssh config from the environment folder using the command 
   ```
-  vagrant ssh-config > ssh-config
+  vagrant ssh-config > sshconfig
   ```
-* Use the extracted ssh config to connect to the VM
+* Copy the extracted ssh config to your default SSH config file in your laptop and connect to the VM using *Remote Development* extension
+  ![Contents of sshconfig file extracted](img/sshconfig-file.png)
+  ![Location of default SSH config file in Laptop](img/default-config.png)
+  ![Contents copied from sshconfig to SSH config file](img/modified-default-config.png)
+  ![VSCode-with-vm](img/vscode-with-vm.png)
 
 
 ### Checklist
@@ -41,8 +45,13 @@
   mysql --version
   sudo service mysql status
   ```
-* Finally to check if the app is working, navigate to the repository folder and use the follwing command
+* To install requirement of the application, navigate to the web app repository folder, and execute this following command
   ```
+  pip3 install -r requirements.txt
+  ```
+* Finally to check if the app is working, navigate to the repository folder and use the following commands
+  ```
+  pip install -r requirements.txt
   python3 chaimtube.py
   ```
 
