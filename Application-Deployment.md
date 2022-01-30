@@ -27,7 +27,7 @@ The application will be deployed to Docker hub repository.
 
 ### Adding DockerHub token to your Github Actions
 * Open the Settings in your Github repository
-  ![Github-Settings](img/github-settings)
+  ![Github-Settings](img/github-settings.png)
 
 * In the "Settings" page on the left side select the "Secrets" option and select the "Actions" tab
   ![Github-Secrets](github-secrets.png)
