@@ -21,10 +21,36 @@
   vagrant ssh-config > sshconfig
   ```
 * Copy the extracted ssh config to your default SSH config file in your laptop and connect to the VM using *Remote Development* extension
-  ![Contents of sshconfig file extracted](img/sshconfig-file.png)
-  ![Location of default SSH config file in Laptop](img/default-config.png)
-  ![Contents copied from sshconfig to SSH config file](img/modified-default-config.png)
-  ![VSCode-with-vm](img/vscode-with-vm.png)
+  
+  <p align = "center">
+  <img src="https://github.com/TIC4302/2022-example-app/wiki/img/sshconfig-file.png" alt="Contents of sshconfig file extracted" style="width:100%">
+  </p>
+  <p align = "center">
+  <b>Contents of sshconfig file extracted</b> 
+  </p>
+  
+  <p align = "center">
+  <img src="https://github.com/TIC4302/2022-example-app/wiki/img/default-config.png" alt="Location of default SSH config file in Laptop" style="width:100%">
+  </p>
+  <p align = "center">
+  <b>Location of default SSH config file in Laptop</b> 
+  </p>
+
+
+  <p align = "center">
+  <img src="https://github.com/TIC4302/2022-example-app/wiki/img/modified-default-config.png" alt="Contents copied from sshconfig to SSH config file" style="width:100%">
+  </p>
+  <p align = "center">
+  <b>Contents copied from sshconfig to SSH config file</b> 
+  </p>
+
+  <p align = "center">
+  <img src="https://github.com/TIC4302/2022-example-app/wiki/img/vscode-with-vm.png" alt="VSCode-with-vm" style="width:100%">
+  </p>
+  <p align = "center">
+  <b>VSCode-with-vm</b> 
+  </p>
+
 
 
 ### Checklist
