@@ -15,7 +15,7 @@
   ```
   sudo mysql_secure_installation
   ```
-  _Press "enter"/"return" for root password, "n" for all options and key in the root password_
+  _At the beginning, press "enter"/"return" for root password, "n" for all options, during the configuration set root password as **pass** in the configuration when asked or root password._
 * Access mysql service with root credentials 
   ```
   mysql -u root -p
