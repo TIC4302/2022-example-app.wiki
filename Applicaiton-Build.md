@@ -40,6 +40,8 @@
   ```
 
 ## Building the Docker Image
+> In latest version of github repository the files are already restructured and `Dockerfile` is added. You can directly build using the `docker-compose` command.
+
 * Let us restructure the `app` folder contents as shown below 
   ```
   app
@@ -104,5 +106,5 @@
 
 * Use the command below to build the application using docker 
   ```
-  docker-compose -f docker-compose.yml --build
+  sudo docker-compose -f docker-compose.yml up --build -d
   ```
