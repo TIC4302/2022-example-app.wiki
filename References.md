@@ -1,6 +1,11 @@
 ### Tools 
 * [Flowchart/Diagram Maker](https://app.diagrams.net/)
 * [VScode-in-Browser](https://vscode.dev/)
+* [Python-safety](https://pyup.io/safety/)
+* [Python-Pyraider](https://github.com/raidersource/pyraider)
+* [Python-bandit](https://pypi.org/project/bandit/)
+* [Trufflehog](https://github.com/trufflesecurity/truffleHog)
+* [Github Market Place](https://github.com/marketplace)
 
 ### Cheatsheets
 * [Github](https://education.github.com/git-cheat-sheet-education.pdf)
@@ -9,6 +14,7 @@
 
 ### Video Tutorials
 * [Python Flask app](https://www.youtube.com/watch?v=w25ea_I89iM)
+* [YML / YAML](https://www.youtube.com/watch?v=1uFVr15xDGg&ab_channel=TechWorldwithNana)
 
 ### Notes
 * [SAST Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
